@@ -2,7 +2,7 @@ This is a summary of all of Stalaris's commands. Arguments surrounded by `<>` ar
 📜 General Commands
 > 
 * `>>about`
-Shows information about the bot, including its version number, some features, and a few statistics.
+\nShows information about the bot, including its version number, some features, and a few statistics.
 
 * `>>invite`
 Provides Vortex's invite link. If you are having trouble inviting Vortex, make sure you are correctly logged in at https://discordapp.com/login
